@@ -1,10 +1,7 @@
 import { Link } from 'react-router-dom';
 import { 
   Mail, 
-  Phone, 
   MapPin, 
-  Facebook, 
-  Twitter, 
   Instagram, 
   Linkedin,
   Zap
@@ -21,10 +18,8 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { icon: Facebook, href: '#', label: 'Facebook' },
-    { icon: Twitter, href: '#', label: 'Twitter' },
-    { icon: Instagram, href: '#', label: 'Instagram' },
-    { icon: Linkedin, href: '#', label: 'LinkedIn' },
+    { icon: Instagram, href: 'https://www.instagram.com/ecell.dypiu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==', label: 'Instagram' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/company/ecell-dypiu/posts/?feedView=all', label: 'LinkedIn' },
   ];
 
   return (
@@ -49,6 +44,8 @@ const Footer = () => {
                 <a
                   key={index}
                   href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={social.label}
                   className="w-10 h-10 bg-gray-900 rounded-lg flex items-center justify-center hover:bg-blue-600 transition-colors duration-300"
                 >
@@ -109,15 +106,6 @@ const Footer = () => {
                   className="text-gray-300 hover:text-purple-400 transition-colors duration-300"
                 >
                   ecell@dypiu.ac.in
-                </a>
-              </div>
-              <div className="flex items-center space-x-3">
-                <Phone className="w-5 h-5 text-blue-400 flex-shrink-0" />
-                <a
-                  href="tel:+919876543210"
-                  className="text-gray-300 hover:text-purple-400 transition-colors duration-300"
-                >
-                  +91 98765 43210
                 </a>
               </div>
             </div>

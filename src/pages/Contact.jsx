@@ -2,7 +2,9 @@ import { motion } from 'framer-motion';
 import { 
   Mail, 
   MapPin, 
-  Clock
+  Clock,
+  Instagram,
+  Linkedin
 } from 'lucide-react';
 
 const Contact = () => {
@@ -21,6 +23,20 @@ const Contact = () => {
       details: 'DYPIU Campus, Akurdi',
       description: 'Pune, Maharashtra 411044',
       link: 'https://maps.app.goo.gl/Hqh4zbbnfpexfRpc8'
+    },
+    {
+      icon: Instagram,
+      title: 'Follow Us',
+      details: '@ecell.dypiu',
+      description: 'Stay updated with our latest activities',
+      link: 'https://www.instagram.com/ecell.dypiu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=='
+    },
+    {
+      icon: Linkedin,
+      title: 'Connect With Us',
+      details: 'E-Cell DYPIU',
+      description: 'Professional networking and updates',
+      link: 'https://www.linkedin.com/company/ecell-dypiu/posts/?feedView=all'
     }
   ];
 
@@ -103,9 +119,11 @@ const Contact = () => {
                 {info.link !== '#' && (
                   <a
                     href={info.link}
+                    target={info.link.includes('instagram') || info.link.includes('linkedin') ? '_blank' : '_self'}
+                    rel={info.link.includes('instagram') || info.link.includes('linkedin') ? 'noopener noreferrer' : ''}
                     className="inline-block mt-4 text-purple-600 hover:text-purple-700 font-semibold"
                   >
-                    Contact Now →
+                    {info.link.includes('instagram') || info.link.includes('linkedin') ? 'Follow Us →' : 'Contact Now →'}
                   </a>
                 )}
               </motion.div>
