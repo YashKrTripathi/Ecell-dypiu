@@ -60,7 +60,7 @@ const Navbar = () => {
           {/* Mobile menu button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className={`md:hidden hamburger-btn ${isOpen ? 'open' : ''}`}
+            className={`block md:hidden hamburger-btn ${isOpen ? 'open' : ''}`}
           >
             <div className="hamburger-line"></div>
             <div className="hamburger-line"></div>

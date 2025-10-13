@@ -856,4 +856,10 @@ svg {
   opacity: 1 !important;
   visibility: visible !important;
   display: inline-block !important;
+}/* Ensu
+re hamburger menu is hidden on desktop */
+@media (min-width: 768px) {
+  .hamburger-btn {
+    display: none !important;
+  }
 }
